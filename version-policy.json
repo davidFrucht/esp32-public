@@ -1,0 +1,8 @@
+{
+  "_comment": "Public version policy for ESP32 Visualizer. min_build_required = 0 means no build is locked.",
+  "min_build_required": 0,
+  "lock_message": "This version of ESP32 Visualizer is no longer supported. Please update to continue.",
+  "win_url": "https://github.com/davidFrucht/ESP32-Visualizer-Releases/releases/latest",
+  "mac_url": "https://apps.apple.com/",
+  "linux_url": "https://snapcraft.io/esp32-visualizer"
+}
